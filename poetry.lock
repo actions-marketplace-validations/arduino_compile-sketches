@@ -1193,14 +1193,14 @@ files = [
 
 [[package]]
 name = "poetry"
-version = "2.5.3"
+version = "2.5.4"
 description = "Python dependency management and packaging made easy."
 optional = false
 python-versions = "<4.0,>=3.10"
 groups = ["pipx"]
 files = [
-    {file = "poetry-2.5.3-py3-none-any.whl", hash = "sha256:63ef7b008e6a2372c5c1747bf3d5247df2320005dbefaa3c3fc82669e63ba497"},
-    {file = "poetry-2.5.3.tar.gz", hash = "sha256:8c8d5c7031bc1953d04b310152e72ad3ee2dae17bcc979a16dae4aecf38f2ee9"},
+    {file = "poetry-2.5.4-py3-none-any.whl", hash = "sha256:1471f7045aeb59baf819f1e15e2303b6922463863555475eaa2d5beb84748559"},
+    {file = "poetry-2.5.4.tar.gz", hash = "sha256:67e8fabef22de00dfaaeed1f1dcabf90c6229f7d548ab03f2e818be64077c62f"},
 ]
 
 [package.dependencies]
@@ -2074,4 +2074,4 @@ cffi = ["cffi (>=1.11)"]
 [metadata]
 lock-version = "2.1"
 python-versions = "3.15.2"
-content-hash = "4206e7e7f09dfcbebb12ca6e6877440559491472187ba38d3c96f6e3e66f7b2a"
+content-hash = "655c06642d86ed22e137690a06d29cba136ab33e1f70032170d0ea558985f475"
